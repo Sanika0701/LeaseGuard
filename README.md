@@ -4,7 +4,7 @@ LeaseGuard is a multi-agent assistant that helps students, especially internatio
 
 **Live app:** https://leaseguard-ma.streamlit.app/
 
-## What it does
+## What it does:
 
 - Upload a lease PDF (or use the built-in sample lease)
 - Flags each clause as illegal, unfair, caution or OK, with a plain-English explanation and the relevant Massachusetts law
@@ -12,7 +12,7 @@ LeaseGuard is a multi-agent assistant that helps students, especially internatio
 - Answers open-ended questions, e.g. "Can my landlord keep my deposit for normal wear and tear?"
 - Drafts a polite email asking the landlord to change the problem clauses
 
-## How it works
+## How it works:
 
 | Agent | Model | Job |
 |---|---|---|
