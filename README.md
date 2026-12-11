@@ -2,8 +2,6 @@
 
 LeaseGuard is a multi-agent assistant that helps students, especially international students, review a rental lease before signing it. It checks the lease against Massachusetts tenant law, flags illegal or unfair clauses, answers questions about tenant rights, and drafts a negotiation email to the landlord.
 
-Final project for IE 5374 Applied Generative AI, Northeastern University, Fall 2026.
-
 **Live app:** https://leaseguard-ma.streamlit.app/
 
 ## What it does
@@ -67,9 +65,3 @@ leaseguard/
 ## Disclaimer
 
 LeaseGuard gives general information about Massachusetts tenant law, not legal advice. For your specific situation, contact a lawyer, your school's legal services office, or the Massachusetts Attorney General's Office.
-
-## Team
-
-- [Name 1]
-- [Name 2]
-- [Name 3]
